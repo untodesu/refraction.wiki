@@ -48,7 +48,7 @@ namespace gameui
 #include "filesystem.h"
 
 //Add custom includes HERE
-#include "vgui_controls/Panel.h"
+#include "vgui_controls/Panel.h"	//Included custom file
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"
@@ -59,22 +59,22 @@ namespace gameui
 {
 	//TODO:	Create panel instances here as pointers!!!
 	//		Panel *panel = NULL;
-	Panel *panel = NULL;
+	Panel *panel = NULL;	//Created panel
 
 	//TODO:	Add main menu panels here
 	//		Through UIManager->CreatePanel(...)
 	void InitPanels(void)
 	{
-		panel = new Panel(NULL, "SomeCoolPanelName");
-		UIManager->CreatePanel(panel);
+		panel = new Panel(NULL, "SomeCoolPanelName");	//Initialized panel
+		UIManager->CreatePanel(panel);	//Registered it
 	}
 
 	//TODO:	Add main menu panels here too
 	//		Through UIManager->DeletePanel(...)
 	void ShutdownPanels(void)
 	{
-		UIManager->DeletePanel(panel);
-		delete panel;
+		UIManager->DeletePanel(panel);	//Unregistered panel
+		delete panel;	//Deleted it
 	}
 }
 
