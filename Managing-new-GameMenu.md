@@ -9,24 +9,26 @@ Should look like that
 ```c++
 "#GameUI_GameMenu_ResumeGame"
 {
-	"command"	"ResumeGame"
-	"text_font"	"MenuLabel"
+	"command"		"ResumeGame"
+	"text_font"		"MenuButton"
 	
-	"text_color"	"MenuLabel"
-	"high_color"	"MenuHighlight"
+	"text_color"		"MenuText"
+	"alt_text_color"	"MenuAltText"
+	"background_color"	"MenuBackground"
 	
-	"text_ynorm"	"0.375"
+	"text_ynorm"		"0.375"
 	
-	"in_game"	"1"
-	"in_menu"	"0"
+	"in_game"		"1"
+	"in_menu"		"0"
 }
 ```
 Where:
 * key -- Label of the button. Can be localized.
 * `command` -- Standard source [GameMenu](https://developer.valvesoftware.com/wiki/GameMenu) command
 * `text_font` -- Text font defined in `%gamedir%/resource/uischeme.res`
-* `text_color` -- The color of text. If button is highlighted - this color will be inverted.
-* `high_color` -- Maximum highlight color (Gradient from 0 (alpha - this.a) to Menu.ButtonWide (alpha - 0))
+* `text_color` -- The color of text.
+* `alt_text_color` -- Text color if button is selected (`bool IsCursorOver(void)`)
+* `background_color` -- Maximum background color (Gradient from 0 (alpha - this.a) to Menu.ButtonWide (alpha - 0))
 * `text_ynorm` -- Normalized text position Y
 * `text_xnorm` -- Normalized text position X
 * `in_game` -- Show this element in-game
