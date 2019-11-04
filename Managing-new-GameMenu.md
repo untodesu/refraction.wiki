@@ -1,5 +1,6 @@
 New game menu uses [[menulayout.res|MenuLayout.res]] file to draw menu.  
-Also it uses [[uischeme.res|UIScheme.res]] to determine position and size of the buttons.
+Also it uses [[uischeme.res|UIScheme.res]] to determine position and size of the buttons.  
+**NOTE:** Use `gameui_refreshmenu` to update menu layout (not pos, colors and fonts! this requires restart!)
 
 # Elements layout
 The arrangement of elements in the resource file coincides with the arrangement of elements in the actual menu
