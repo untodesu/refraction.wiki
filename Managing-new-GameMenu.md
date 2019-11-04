@@ -6,10 +6,13 @@ The arrangement of elements in the resource file coincides with the arrangement 
 # Menu buttons
 Should look like that
 ```c++
-"#GameUI_GameMenu_Disconnect"
+"#GameUI_GameMenu_ResumeGame"
 {
-	"command"	"Disconnect"
-	"text_font"	"MenuLarge"
+	"command"	"ResumeGame"
+	"text_font"	"MenuLabel"
+	
+	"text_color"	"MenuLabel"
+	"high_color"	"MenuHighlight"
 	
 	"text_ynorm"	"0.375"
 	
@@ -21,6 +24,8 @@ Where:
 * key -- Label of the button. Can be localized.
 * `command` -- Standard source [GameMenu](https://developer.valvesoftware.com/wiki/GameMenu) command
 * `text_font` -- Text font defined in `%gamedir%/resource/uischeme.res`
+* `text_color` -- The color of text. If button is highlighted - this color will be inverted.
+* `high_color` -- Maximum highlight color (Gradient from 0 (alpha - this.a) to Menu.ButtonWide (alpha - 0))
 * `text_ynorm` -- Normalized text position Y
 * `text_xnorm` -- Normalized text position X
 * `in_game` -- Show this element in-game
