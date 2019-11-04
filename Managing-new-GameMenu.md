@@ -1,4 +1,5 @@
-New game menu uses `%gamedir%/resource/menulayout.res` file to draw menu
+New game menu uses [[menulayout.res|MenuLayout.res]] file to draw menu.  
+Also it uses [[uischeme.res|UIScheme.res]] to determine position and size of the buttons.
 
 # Elements layout
 The arrangement of elements in the resource file coincides with the arrangement of elements in the actual menu
