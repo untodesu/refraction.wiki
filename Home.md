@@ -1,2 +1,2 @@
-# Welcome to the hl2-leakbase wiki!
+# Welcome to the refraction mod wiki!
 
