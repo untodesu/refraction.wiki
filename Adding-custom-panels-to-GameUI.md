@@ -61,6 +61,6 @@ void MyCoolElement::Paint(void)
 void MyCoolElement::Init(void)
 {
 	//TODO: Initialize something!
-    //NOTE: Now you have to load all related with .res files data here, in future i want to implement this inside UIElement, so you can use LoadSettingsFromResource(const char *) or just from BaseClass::Init(void), i dunno.
+	//NOTE: Now you have to load all related with .res files data here, in future i want to implement this inside UIElement, so you can use LoadSettingsFromResource(const char *) or just from BaseClass::Init(void), i dunno.
 }
 ```
