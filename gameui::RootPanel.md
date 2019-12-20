@@ -32,4 +32,4 @@
 
 **`<private> IGameUI * m_pGameui`**
 * _Purpose:_ IGameUI instance.
-* _Getter:_ `<private> bool RootPanel::LoadGameUI(void)`
+* _Getter:_ `<public> IGameUI * gameui::RootPanel::GetGameUI(void)`
