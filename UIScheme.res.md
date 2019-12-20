@@ -4,7 +4,7 @@
 ///////////////////////////////////////////////////////////
 // sections:
 //		Colors			- all the colors used by the scheme
-//		BaseSettings	- contains settings for app to use to draw controls
+//		BaseSettings		- contains settings for app to use to draw controls
 //		Fonts			- list of all the fonts used by app
 //
 ///////////////////////////////////////////////////////////
@@ -16,8 +16,8 @@ Scheme
 	Colors
 	{
 		"MenuText"			"255 255 255 255"	//Standard text color
-		"MenuAltText"		"255 255 255 255"	//Selected text color
-		"MenuBackground"	"112 120 128 255"	//Selected bg color
+		"MenuAltText"			"255 255 255 255"	//Selected text color
+		"MenuBackground"		"112 120 128 255"	//Selected bg color
 		
 		"LogoColor"			"255 255 255 200"	//Logo text color
 	}
@@ -29,19 +29,19 @@ Scheme
 	BaseSettings
 	{
 		//Main menu (buttons)
-		"Menu.XPos"				"53"
-		"Menu.YPos"				"240"
+		"Menu.XPos"			"53"
+		"Menu.YPos"			"240"
 		"Menu.ButtonWide"		"128"
 		"Menu.ButtonTall"		"32"
-		"Menu.ButtonRollover"	"ui/button_rollover.wav"
+		"Menu.ButtonRollover"		"ui/button_rollover.wav"
 		"Menu.ButtonClick"		"ui/button_click.wav"
 		
 		//Game logo
-		"Logo.XPos"				"48"
-		"Logo.YPos"				"168"
-		"Logo.Wide"				"640"
-		"Logo.Tall"				"72"
-		"Logo.Font"				"GameTitle"
+		"Logo.XPos"			"48"
+		"Logo.YPos"			"168"
+		"Logo.Wide"			"640"
+		"Logo.Tall"			"72"
+		"Logo.Font"			"GameTitle"
 		"Logo.Color"			"LogoColor"
 	}
 	
