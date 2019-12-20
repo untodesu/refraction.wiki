@@ -1,3 +1,5 @@
+Why? It's much easier to create a panel than go to the `vgui int.cpp` and define it knee-deep in c++ every time.
+
 1. First of all, you will need a cloned refraction-mod repository, so yes, you can clone it using git, or just download zip archive from main page
 ```
 git clone https://github.com/undbsd/refraction-mod.git
