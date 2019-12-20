@@ -16,7 +16,7 @@ using namespace std;	//Yes.
 using namespace vgui;
 using namespace gameui;	//For all stuff from GameUI, you can wrap all code in the namespace gameui {...} instead.
 ```
-3. Create new class, name it whatever you want. This class should inherit `UIElement`
+3. Create new class, name it whatever you want. This class should inherit [[UIElement|gameui::UIElement]]
 ```cpp
 //-----------------------------------------------------------------------------
 // Purpose:  Hey! the dummy element!
@@ -30,7 +30,7 @@ public:
 	void Init(void);
 };
 ```
-4. Now lets "tell" GameUI that this class is the new UI element. You can use `DECLARE_UIELEMENT`, `DECLARE_UIELEMENT_VA_PARENT` or `DECLARE_UIELEMENT_VA` for this.
+4. Now lets "tell" GameUI that this class is the new UI element. You can use [[DECLARE_UIELEMENT|gameui::UIElementHelper]], `DECLARE_UIELEMENT_VA_PARENT` or `DECLARE_UIELEMENT_VA` for this.
 ```cpp
 DECLARE_UIELEMENT(MyCoolElement);
 //DECLARE_UIELEMENT_VA_PARENT(MyCoolElement);	//This makes parent NULL and passes custom args after it
