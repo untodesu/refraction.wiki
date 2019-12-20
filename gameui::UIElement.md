@@ -11,4 +11,4 @@
 * _Input - `const char *name`:_ Element name.
 
 **`<public virtual> void gameui::UIElement::Init(void)`**
-* _Purpose:_ Load stuff from UIscheme.
+* _Purpose:_ Load stuff from [[UIScheme|UIScheme.res]].
