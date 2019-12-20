@@ -50,5 +50,5 @@ Then add this before the first `????->Create(...)` call:
 gameui::OverrideUI::Create(gameuiDLL);
 gameui::OverrideGameUI();
 ```
-9. Copy the `uischeme.res` and `menulayout.res` from `repo_root/game/refraction/resource/` to your mod `resource/` directory.
+9. **OPTIONAL:** Copy the [[UIScheme.res|UIScheme.res]] and [[MenuLayout.res|MenuLayout.res]] from `repo_root/game/refraction/resource/` to your mod `resource/` directory.
 10. Compile the mod.
