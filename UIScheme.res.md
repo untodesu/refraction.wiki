@@ -16,10 +16,10 @@ Scheme
 	Colors
 	{
 		"MenuText"			"255 255 255 255"	//Standard text color
-		"MenuAltText"		"0 0 0 255"			//Selected text color
-		"MenuBackground"	"255 165 0 255"		//Selected bg color
+		"MenuAltText"		"255 255 255 255"	//Selected text color
+		"MenuBackground"	"112 120 128 255"	//Selected bg color
 		
-		"LogoColor"			"255 255 255 150"	//Logo text color
+		"LogoColor"			"255 255 255 200"	//Logo text color
 	}
 	
 	///////////////////// BASE SETTINGS ////////////////////////
@@ -29,18 +29,20 @@ Scheme
 	BaseSettings
 	{
 		//Main menu (buttons)
-		"Menu.XPos"			"53"
-		"Menu.YPos"			"240"
-		"Menu.ButtonWide"	"128"
-		"Menu.ButtonTall"	"32"
+		"Menu.XPos"				"53"
+		"Menu.YPos"				"240"
+		"Menu.ButtonWide"		"128"
+		"Menu.ButtonTall"		"32"
+		"Menu.ButtonRollover"	"ui/button_rollover.wav"
+		"Menu.ButtonClick"		"ui/button_click.wav"
 		
 		//Game logo
-		"Logo.XPos"			"48"
-		"Logo.YPos"			"168"
-		"Logo.Wide"			"640"
-		"Logo.Tall"			"72"
-		"Logo.Font"			"GameTitle"
-		"Logo.Color"		"LogoColor"
+		"Logo.XPos"				"48"
+		"Logo.YPos"				"168"
+		"Logo.Wide"				"640"
+		"Logo.Tall"				"72"
+		"Logo.Font"				"GameTitle"
+		"Logo.Color"			"LogoColor"
 	}
 	
 	//
@@ -88,9 +90,8 @@ Scheme
 	// specifies all the custom (non-system) font files that need to be loaded to service the above described fonts
 	CustomFontFiles
 	{
-		"1"		"resource/hl2hud.ttf"		//Actually SV Basic Manual but renamed. Download it here: https://www.dafont.com/sv-basic-manual.font
-		"2"		"resource/K12HL2.ttf"
-		"3"		"resource/HALFLIFE2.ttf"
+		"1"		"resource/K12HL2.ttf"		//Logo
+		"2"		"resource/HALFLIFE2.ttf"
 	}
 }
 ```
