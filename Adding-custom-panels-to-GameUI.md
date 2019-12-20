@@ -30,17 +30,11 @@ public:
 	void Init(void);
 };
 ```
-4. Now lets "tell" GameUI that this class is the new UI element. Create new function (i prefer name it className_Instance), which should return pointer to `UIElement`. After that, create static `UIElementHelper` instance, which is finally makes our class visible to API.
+4. Now lets "tell" GameUI that this class is the new UI element. You can use `DECLARE_UIELEMENT`, `DECLARE_UIELEMENT_VA_PARENT` or `DECLARE_UIELEMENT_VA` for this.
 ```cpp
-//-----------------------------------------------------------------------------
-// Purpose: Create function & API helper for GameUI API
-//-----------------------------------------------------------------------------
-static UIElement * MyCoolElement_Instance(void)
-{
-	//Yes, just like that!
-	return new UIElement(NULL);
-}
-static UIElementHelper s_MyCoolElement_Helper(MyCoolElement_Instance);
+DECLARE_UIELEMENT(MyCoolElement);
+//DECLARE_UIELEMENT_VA_PARENT(MyCoolElement);	//This makes parent NULL and passes custom args after it
+//DECLARE_UIELEMENT_VA(MyCoolElement, NULL);	//This have completely custom constructor args
 ```
 
 5. Finally, implement all class' methods (you can override `UIElement`'s `void Init(void)` and do some preparing to draw. NOTE: Constructor MUST define BaseClass()
