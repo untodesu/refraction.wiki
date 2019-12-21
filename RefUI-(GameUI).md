@@ -52,11 +52,11 @@ Right here! Check out the tutorials:
 * [[Create custom panel!|Adding-custom-panels-to-GameUI]]
 
 And the classes' descriptions:
-* [[OverrideUI|gameui::OverrideUI]]
-* [[RootPanel|gameui::RootPanel]]
-* [[UIElement|gameui::UIElement]]
-* [[UIElementHelper|gameui::UIElementHelper]]
-* [[UIManager|gameui::UIManager]]
+* [[Overrided UI common methods|gameui::OverrideUI]]
+* [[UI Root panel|gameui::RootPanel]]
+* [[UI Element|gameui::UIElement]]
+* [[The API helper|gameui::UIElementHelper]]
+* [[Common GameUI methods|gameui::GameUI]]
 
 Also the predefined panels instructions and file listings:
 * [[Custom Game menu|Managing-new-GameMenu]]
