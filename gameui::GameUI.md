@@ -25,9 +25,9 @@
 * _Input - `wchar_t *dst`:_ Pointer to output string buffer
 * _Input - `size_t dst_len`:_ Length of output buffer
 
-# Fields
-#### `<private static> std::vector<UIElementInstanceFn> m_vInstances`
+# Members
+#### `std::vector<UIElementInstanceFn> m_vInstances`
 * _Purpose:_ List of all defined UI element instance functions.
 
-#### `<private static> std::vector<UIElement *> m_vpElements`
+#### `std::vector<UIElement *> m_vpElements`
 * _Purpose:_ List of all allocated UI panels (Used for finding and deallocation.)
