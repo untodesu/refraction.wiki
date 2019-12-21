@@ -16,13 +16,13 @@ $Folder "GameUI"
 	$File	"$SRCDIR\game\client\gameui\gameui_rootpanel.cpp"
 	$File	"$SRCDIR\game\client\gameui\gameui_override.h"
 	$File	"$SRCDIR\game\client\gameui\gameui_override.cpp"
-	$File	"$SRCDIR\game\client\gameui\gameui_manager.h"
-	$File	"$SRCDIR\game\client\gameui\gameui_manager.cpp"
+	$File	"$SRCDIR\game\client\gameui\gameui_element.h"
+	$File	"$SRCDIR\game\client\gameui\gameui_element.cpp"
+	$File	"$SRCDIR\game\client\gameui\gameui.h"
+	$File	"$SRCDIR\game\client\gameui\gameui.cpp"
 	
 	$Folder "Elements"
 	{
-		$File	"$SRCDIR\game\client\gameui\elements\gameui_menubutton.h"
-		$File	"$SRCDIR\game\client\gameui\elements\gameui_menubutton.cpp"
 		$File	"$SRCDIR\game\client\gameui\elements\gameui_menupanel.cpp"
 		$File	"$SRCDIR\game\client\gameui\elements\gameui_logo.cpp"
 	}
