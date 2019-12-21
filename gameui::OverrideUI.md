@@ -16,7 +16,7 @@
 * _Returns - `vgui::VPANEL`:_ The GameUI VGUI root panel handle.
 
 #### `<public static> IGameUI * GetGameUI(void)`
-* _Purpose:_ `<public> IGameUI * gameui::RootPanel::GetGameUI(void)` wrapper.
+* _Purpose:_ [[RootPanel::GetGameUI|gameui::RootPanel#public-igameui--getgameuivoid]] wrapper.
 * _Returns - `IGameUI *`:_ Pointer to `IGameUI` interface.
 
 # Fields
