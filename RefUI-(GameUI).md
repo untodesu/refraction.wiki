@@ -71,4 +71,4 @@ Also the predefined panels instructions and file listings:
 - [x] Add initialization foolproof
 - [ ] Implement API for loading dialogs
 - [ ] Add swarm-like `CBaseModFrame`
-- [ ] Implement API for opening windows and parsing some XAML windows (Yeah! WPF-Like!)
+- [ ] Implement API for opening windows and parsing some HTML
