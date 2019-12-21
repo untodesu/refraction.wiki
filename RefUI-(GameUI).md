@@ -9,7 +9,7 @@ As simple as registering panels for the HUD:
 ```cpp
 #include "cbase.h"
 #include "filesystem.h"
-#include "../gameui_manager.h"
+#include "../gameui.h"
 
 #include "vgui_controls/AnimationController.h"
 #include <vgui/ISurface.h>
