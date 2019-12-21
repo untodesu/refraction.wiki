@@ -10,11 +10,11 @@
 
 #### `void Initialize(void)`
 * _Purpose:_ Initialize (create) all panels.
-* **NOTE:** This function have foolproof - to use it, define a macro named `GAMEUI_ALLOW_INIT` before `#include "gameui.h"`
+* **NOTE:** This function have the foolproof. To use this function, define a macro named `GAMEUI_ALLOW_INIT` before `#include "gameui.h"`
 
 #### `void Shutdown(void)`
 * _Purpose:_ Shutdown all panels
-* **NOTE:** This function have foolproof - to use it, define a macro named `GAMEUI_ALLOW_INIT` before `#include "gameui.h"`
+* **NOTE:** This function have the foolproof. To use this function, define a macro named `GAMEUI_ALLOW_INIT` before `#include "gameui.h"`
 
 #### `UIElement * GetElement(const char *elementName)`
 * _Purpose:_ Find named UI element
