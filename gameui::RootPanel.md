@@ -4,25 +4,25 @@
 * _Defined in:_ `src/game/client/gameui/gameui_rootpanel.cpp`
 
 # Methods
-#### `<public> RootPanel(vgui::VPANEL parent)`
+#### `RootPanel(vgui::VPANEL parent)`
 * _Purpose:_ Constructor.
 * _Input - `vgui::VPANEL parent`:_ The GameUI VGUI panel handle.
 
-#### `<public virtual> ~RootPanel(void)`
+#### `~RootPanel(void)`
 * _Purpose:_ Destructor.
 
-#### `<public> IGameUI * GetGameUI(void)`
+#### `IGameUI * GetGameUI(void)`
 * _Purpose:_ Data accessor to VGUI IGameUI interface.
 * _Returns - `IGameUI *`:_ Pointer to `IGameUI` interface.
 
-#### `<protected virtual> void ApplySchemeSettings(vgui::IScheme *scheme)`
+#### `void ApplySchemeSettings(vgui::IScheme *scheme)`
 * _Purpose:_ Applies scheme settings and resizes panel to full screen space
 * _Input - `vgui::IScheme *scheme`:_ The new scheme.
 
-#### `<private> bool LoadGameUI(void)`
+#### `bool LoadGameUI(void)`
 * _Purpose:_ Creates new IGameUI instance.
 * _Returns - `bool`:_ True on success.
 
 # Fields
-#### `<private> IGameUI * m_pGameui`
+#### `IGameUI * m_pGameui`
 * _Purpose:_ IGameUI instance.
