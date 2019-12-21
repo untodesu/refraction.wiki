@@ -4,18 +4,21 @@
 * Defined in: `src/game/client/gameui/gameui_override.cpp`
 
 # Methods
-**`<public static> void gameui::OverrideUI::Create(vgui::VPANEL parent)`**
-* _Purpose:_ Creates new root panel and initializes UI elements..
+#### `<public static> void Initialize(vgui::VPANEL parent)`
+* _Purpose:_ Creates new root panel and initializes UI elements...
 * _Input - `vgui::VPANEL parent`:_ The GameUI VGUI panel handle.
 
-**`<public static> vgui::VPANEL gameui::OverrideUI::GetVPanel(void)`**
+#### `<public static> void Shutdown(void)`
+* _Purpose:_ Deletes root panel
+
+#### `<public static> vgui::VPANEL GetVPanel(void)`
 * _Purpose:_ Data accessor
 * _Returns - `vgui::VPANEL`:_ The GameUI VGUI root panel handle.
 
-**`<public static> IGameUI * gameui::OverrideUI::GetGameUI(void)`**
+#### `<public static> IGameUI * GetGameUI(void)`
 * _Purpose:_ `<public> IGameUI * gameui::RootPanel::GetGameUI(void)` wrapper.
 * _Returns - `IGameUI *`:_ Pointer to `IGameUI` interface.
 
 # Fields
-**`<public static> gameui::RootPanel * m_pRootPanel`**
-* _Purpose:_ `gameui::RootPanel` instance.
+#### `<private static> gameui::RootPanel * m_pRootPanel`
+* _Purpose:_ [[RootPanel|gameui::RootPanel]] instance.
