@@ -9,19 +9,19 @@
 * _Turns into:_ `UIElement *(*)(void)`
 
 # Methods
-#### `<public static> void gameui::UIManager::AddPanel(UIElementInstanceFn pfnInstance)`
+#### `<public static> void UIManager::AddPanel(UIElementInstanceFn pfnInstance)`
 * _Purpose:_ Add new panel instance function to the list.
 * _Input - `UIElementInstanceFn pfnInstance`:_ Instance function.
 
-#### `<public static> UIElement * gameui::UIManager::GetElement(const char *elementName)`
+#### `<public static> UIElement * UIManager::GetElement(const char *elementName)`
 * _Purpose:_ Find named UI element
 * _Input - `const char *elementName`:_ Element's name
 * _Returns - `UIElement *`:_ Found element or `NULL`
 
-#### `<public static> void gameui::UIManager::Initialize(void)`
+#### `<public static> void UIManager::Initialize(void)`
 * _Purpose:_ Initialize (create) all panels.
 
-#### `<public static> void gameui::UIManager::Shutdown(void)`
+#### `<public static> void UIManager::Shutdown(void)`
 * _Purpose:_ Shutdown all panels
 
 # Fields
