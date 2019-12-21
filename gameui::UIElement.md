@@ -4,6 +4,14 @@
 * Declared in: `src/game/client/gameui/gameui_element.h`
 * Defined in: `src/game/client/gameui/gameui_element.cpp`
 
+# Related type aliases
+#### `UIElementInstanceFn`
+* _Purpose:_ Instance (Allocation) function pointer
+* _Turns into:_ `UIElement *(*)(void)`
+
+# Related classes
+* [[UIElementHelper|gameui::UIElementHelper]]
+
 # Methods
 #### `UIElement(vgui::Panel *parent, const char *name)`
 * _Purpose:_ Constructor.
