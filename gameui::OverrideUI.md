@@ -28,6 +28,6 @@
 * _Purpose:_ [[RootPanel::GetGameUI|gameui::RootPanel#public-igameui--getgameuivoid]] wrapper.
 * _Returns - `IGameUI *`:_ Pointer to `IGameUI` interface.
 
-# Fields
+# Members
 #### `gameui::RootPanel * m_pRootPanel`
 * _Purpose:_ [[RootPanel|gameui::RootPanel]] instance.
