@@ -62,3 +62,13 @@ Also the predefined panels instructions and file listings:
 * [[Custom Game menu|Managing-new-GameMenu]]
 * [[Menu layout resource|MenuLayout.res]]
 * [[UI scheme resource|UIScheme.res]]
+
+# TODO List
+- [x] Refactor code to valve's naming system
+- [x] Get rid STL strings.
+- [x] Move MenuButton inside MenuPanel
+- [x] Add shutdown and get element functions
+- [x] Add initialization foolproof
+- [ ] Implement API for loading dialogs
+- [ ] Add swarm-like `CBaseModFrame`
+- [ ] Implement API for opening windows and parsing some XAML windows (Yeah! WPF-Like!)
