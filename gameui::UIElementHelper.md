@@ -4,7 +4,7 @@
 * Defined in: `src/game/client/gameui/gameui_manager.cpp`
 
 # Related Macros
-**`DECLARE_UIELEMENT(className)`**
+#### `DECLARE_UIELEMENT(className)`
 * _Purpose:_ Makes class visible to GameUI API
 * _Turns into:_
 ```cpp
@@ -15,7 +15,7 @@ static UIElement * className_Instance(void)
 static UIElementHelper s_className_Helper(className_Instance)
 ```
 
-**`DECLARE_UIELEMENT_VA_PARENT(className, ...)`**
+#### `DECLARE_UIELEMENT_VA_PARENT(className, ...)`
 * _Purpose:_ Makes class visible to GameUI API, but with different constructor & default parent (`NULL`)
 * _Turns into:_
 ```cpp
@@ -26,7 +26,7 @@ static UIElement * className_Instance(void)
 static UIElementHelper s_className##_Helper(className_Instance)
 ```
 
-**`DECLARE_UIELEMENT_VA(className, ...)`**
+#### `DECLARE_UIELEMENT_VA(className, ...)`
 * _Purpose:_ Makes class visible to GameUI API, but with different constructor
 * _Turns into:_
 ```cpp
@@ -38,6 +38,6 @@ static UIElementHelper s_className_Helper(className_Instance)
 ```
 
 # Methods
-**`<public> void gameui::UIElementHelper::UIElementHelper(UIElementInstanceFn pfnInstance)`**
+#### `<public> void UIElementHelper(UIElementInstanceFn pfnInstance)`
 * _Purpose:_ Constructor.
 * _Input - `UIElementInstanceFn pfnInstance`:_ Instance function.
