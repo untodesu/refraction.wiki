@@ -23,6 +23,6 @@
 * _Purpose:_ Creates new IGameUI instance.
 * _Returns - `bool`:_ True on success.
 
-# Fields
+# Members
 #### `IGameUI * m_pGameui`
 * _Purpose:_ IGameUI instance.
