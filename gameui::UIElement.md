@@ -19,7 +19,7 @@
 * _Input - `const char *name`:_ Element name.
 
 #### `void Init(void)`
-* _Purpose:_ Being called inside [[GameUI::Initialize|gameui::GameUI#public-static-void-initializevoid]]
+* _Purpose:_ Being called inside [[GameUI::Initialize|gameui::GameUI#void-initializevoid]]
 
 #### `void Shutdown(void)`
-* _Purpose:_ Being called inside [[GameUI::Shutdown|gameui::GameUI#public-static-void-shutdownvoid]]
+* _Purpose:_ Being called inside [[GameUI::Shutdown|gameui::GameUI#void-shutdownvoid]]
