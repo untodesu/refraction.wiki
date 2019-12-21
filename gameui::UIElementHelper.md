@@ -1,7 +1,7 @@
 # Basic info
 * Purpose: Helper to allow programmer like UI elements and classes
-* Declared in: `src/game/client/gameui/gameui_manager.h`
-* Defined in: `src/game/client/gameui/gameui_manager.cpp`
+* Declared in: `src/game/client/gameui/gameui_element.h`
+* Defined in: `src/game/client/gameui/gameui_element.cpp`
 
 # Related Macros
 #### `DECLARE_UIELEMENT(className)`
@@ -38,6 +38,6 @@ static UIElementHelper s_className_Helper(className_Instance)
 ```
 
 # Methods
-#### `<public> void UIElementHelper(UIElementInstanceFn pfnInstance)`
+#### `void UIElementHelper(UIElementInstanceFn pfnInstance)`
 * _Purpose:_ Constructor.
-* _Input - `UIElementInstanceFn pfnInstance`:_ Instance function.
+* _Input - `UIElementInstanceFn pfnInstance`:_ [[Instance function|gameui::UIElement#uielementinstancefn]].
