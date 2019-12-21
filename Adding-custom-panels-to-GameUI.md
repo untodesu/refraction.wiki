@@ -1,4 +1,4 @@
-1. Create new .cpp file somewhere (Recommended: `Source Files->GameUI->Elements` (`root/src/game/client/gameui/elements/`) and name it whatever you want.
+1. Create new .cpp file somewhere (Recommended is `Source Files->GameUI->Elements` (`root/src/game/client/gameui/elements/`)) and name it whatever you want.
 2. Now add must-have includes and usings to it:
 ```cpp
 #include "cbase.h"
@@ -28,9 +28,10 @@ public:
 	MyCoolElement(Panel *parent);
 	void Paint(void);
 	void Init(void);
+	void Shutdown(void);
 };
 ```
-4. Now lets "tell" GameUI that this class is the new UI element. You can use [[DECLARE_UIELEMENT|gameui::UIElementHelper]], `DECLARE_UIELEMENT_VA_PARENT` or `DECLARE_UIELEMENT_VA` for this.
+4. Now lets "tell" GameUI that this class is the new UI element. You can use [[DECLARE_UIELEMENT|gameui::UIElementHelper#declare_uielementclassname]], `DECLARE_UIELEMENT_VA_PARENT` or `DECLARE_UIELEMENT_VA` for this.
 ```cpp
 DECLARE_UIELEMENT(MyCoolElement);
 //DECLARE_UIELEMENT_VA_PARENT(MyCoolElement);	//This makes parent NULL and passes custom args after it
@@ -61,6 +62,14 @@ void MyCoolElement::Paint(void)
 void MyCoolElement::Init(void)
 {
 	//TODO: Initialize something!
-	//NOTE: Now you have to load all related with .res files data here, in future i want to implement this inside UIElement, so you can use LoadSettingsFromResource(const char *) or just from BaseClass::Init(void), i dunno.
 }
+
+//-----------------------------------------------------------------------------
+// Purpose: Shutdown
+//-----------------------------------------------------------------------------
+void MyCoolElement::Shutdown(void)
+{
+	//TODO: Shutdown something!
+}
+
 ```
