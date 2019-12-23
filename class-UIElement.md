@@ -12,11 +12,11 @@
 * **Input - `const char *name`:** The panel's name
 
 #### `void Init(void)`
-* **Purpose:** Being called inside [[GameUI::CreatePanels|GameUI-class#void-createpanelsvoid]]
+* **Purpose:** Being called inside [[GameUI::CreatePanels|class-GameUI#void-createpanelsvoid]]
 * **Virtual**
 
 #### `void Shutdown(void)`
-* **Purpose:** Being called inside [[GameUI::DeletePanels|GameUI-class#void-deletepanelsvoid]]
+* **Purpose:** Being called inside [[GameUI::DeletePanels|class-GameUI#void-deletepanelsvoid]]
 * **Virtual**
 
 #### `void SetSizeNormal(float w, float h)`
