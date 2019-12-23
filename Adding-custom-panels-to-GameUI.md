@@ -3,7 +3,7 @@
 ```cpp
 #include "cbase.h"
 #include "filesystem.h"
-#include "../gameui.h"	//src/gameui/elements/
+#include <gameui.h>	//src/gameui/elements/
 
 #include "vgui_controls/AnimationController.h"
 #include <vgui/ISurface.h>
@@ -31,7 +31,7 @@ public:
 	void Shutdown(void);
 };
 ```
-4. Now lets "tell" GameUI that this class is the new UI element. You can use [[DECLARE_UIELEMENT|gameui::UIElementHelper#declare_uielementclassname]], `DECLARE_UIELEMENT_VA_PARENT` or `DECLARE_UIELEMENT_VA` for this.
+4. Now lets "tell" GameUI that this class is the new UI element. You can use `DECLARE_UIELEMENT`, `DECLARE_UIELEMENT_VA_PARENT` or `DECLARE_UIELEMENT_VA` for this.
 ```cpp
 DECLARE_UIELEMENT(MyCoolElement);
 //DECLARE_UIELEMENT_VA_PARENT(MyCoolElement);	//This makes parent NULL and passes custom args after it
