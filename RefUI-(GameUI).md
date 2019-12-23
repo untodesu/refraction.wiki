@@ -9,7 +9,7 @@ As simple as registering panels for the HUD:
 ```cpp
 #include "cbase.h"
 #include "filesystem.h"
-#include "../gameui.h"
+#include <gameui.h>
 
 #include "vgui_controls/AnimationController.h"
 #include <vgui/ISurface.h>
@@ -52,11 +52,8 @@ Right here! Check out the tutorials:
 * [[Create custom panel!|Adding-custom-panels-to-GameUI]]
 
 And the classes' descriptions:
-* [[Overrided UI common methods|gameui::OverrideUI]]
-* [[UI Root panel|gameui::RootPanel]]
-* [[UI Element|gameui::UIElement]]
-* [[The API helper|gameui::UIElementHelper]]
-* [[Common GameUI methods|gameui::GameUI]]
+* [[UI manager|class-GameUI]]
+* [[UI Element|class-UIElement]]
 
 Also the predefined panels instructions and file listings:
 * [[Custom Game menu|Managing-new-GameMenu]]
@@ -65,7 +62,8 @@ Also the predefined panels instructions and file listings:
 
 # TODO List
 - [x] Refactor code to valve's naming system
-- [x] Get rid STL strings.
+- [x] Get rid of STL strings.
+- [x] Get rid of STL vectors.
 - [x] Move MenuButton inside MenuPanel
 - [x] Add shutdown and get element functions
 - [x] Add initialization foolproof
