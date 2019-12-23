@@ -1,3 +1,6 @@
+# This page is still obsolete
+For correct implementation, use `.../src/game/client/client_refraction.vpc`, `.../src/game/client/vgui_int.cpp` (Find this: `<< GameUI >>`)
+
 # Preparing
 1. Clone git repository or download zip
 ```bash
